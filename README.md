@@ -7,12 +7,12 @@ One wrong move could end your adventure 💀
 
 🎮 How the Game Works
 
-The game runs in the terminal / console
-Each day presents new survival situations
-You choose actions by typing numbers (like 1, 2, or 3)
-Your health changes depending on your decisions
-If your health reaches 0 → Game Over
-Survive all 5 days to win 🎉
+- The game runs in the terminal / console
+- Each day presents new survival situations
+- You choose actions by typing numbers (like 1, 2, or 3)
+- Your health changes depending on your decisions
+- If your health reaches 0 → Game Over
+- Survive all 5 days to win 🎉
 
 🧠 Concepts Used (What I Learned)
 This project helped me practice:
