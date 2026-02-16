@@ -1,4 +1,4 @@
-🏝️ Five Days of Doom (January 28th - 30th 2026.
+🏝️ Five Days of Doom (January 28th - 30th 2026)
 
 A story-based survival game made in Python where your choices decide if you live… or die.
 You play as a plane crash survivor stranded on a mysterious island.
